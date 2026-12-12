@@ -1,0 +1,5 @@
+Lesson 20: Survey design 📝
+I built a short study-habits survey and tested it with bad inputs such as 30 study hours, a blank rating and a repeated ID. All test cases were flagged as expected.
+My takeaway: good analysis starts with clear questions. (Responses are made-up test data.)
+GitHub: [paste your folder link]
+#SurveyDesign #DataAnalytics #Excel #LearningInPublic
